@@ -1,0 +1,39 @@
+[
+  {
+    "id": 69582067,
+    "name": "Test Company 1",
+    "responsible_user_id": 14592698,
+    "group_id": 0,
+    "created_by": 14592698,
+    "updated_by": 14592698,
+    "created_at": 1798121332,
+    "updated_at": 1798121332,
+    "closest_task_at": null,
+    "is_deleted": false,
+    "custom_fields_values": [
+      {
+        "field_id": 2610643,
+        "field_name": "Телефон",
+        "field_code": "PHONE",
+        "field_type": "multitext",
+        "values": [
+          {
+            "value": "+998901111111",
+            "enum_id": 5044013,
+            "enum_code": "WORK"
+          }
+        ],
+        "is_masked": false
+      }
+    ],
+    "account_id": 33443810,
+    "_links": {
+      "self": {
+        "href": "https://nurillohnaimov.amocrm.ru/api/v4/companies/69582067?limit=250&page=1"
+      }
+    },
+    "_embedded": {
+      "tags": []
+    }
+  }
+]
